@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="16" height="16" tilewidth="24" tileheight="24" infinite="1">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <layer id="1" name="Ground" width="16" height="16">
+  <data encoding="base64" compression="zstd">
+   <chunk x="-16" y="-16" width="16" height="16">
+   KLUv/WAAA7UDAFJJDQkQsJ4DMFoHkRRv/BfED649uLMi58mJs3+z3Li7+isv3pAPX0//4+9dOPrCDrw5ov5cSWcGGSDgLpSiDoRATkt3p8mtU3MhzV2z5AwYeavu/NkIy2WCA0SCJ+7GhdTwmgPZuIicPC04Pzw/8Dz8OZVGTTY=
+  </chunk>
+   <chunk x="0" y="-16" width="16" height="16">
+   KLUv/WAAA5UDAIIJDQkQsJ4D8FMPkRS/Pj36G5tvX3+uvL96c+Su/Z8rL84eJx588vfhyl14OsMO3HmCvtxA7gYXIAApZqoHuoaIA5CgnQ7drebgzMLbvGPQ9nPhDiANyQTuWGjyTQTES/fkqWiBU6cfnJ85DxYlBVCCDQ==
+  </chunk>
+   <chunk x="-16" y="0" width="16" height="16">
+   KLUv/WAAA40DAFIJDAkQsJ4D8AijkRSvfnpU3P3b2K+j6oMH/j89+nLjwv+58uKu8+Tv7d8cOXGW+fHhax6gEGmSKSllzzBTcTo4jEhexAIKF1dg6oCkJNBRY/C/Dpt2VlueG8jZfuIT/67v0e7rem2DeuqpnQxLKDwB
+  </chunk>
+   <chunk x="0" y="0" width="16" height="16">
+   KLUv/WAAA50DAPLICwkQsJ4DZHpYlRTI27Q4emfvfr36T3z6H1648+TGH7058jY483f2B77cfX2u/LgaH6AAK9xUY8/wcnHbUfItPdeMK6or0eiGIj1AmOASLdef25kMJMV8g9G0nxnAaSCIvQtdJFzH1u+o5z11p8MAVT4=
+  </chunk>
+  </data>
+ </layer>
+</map>

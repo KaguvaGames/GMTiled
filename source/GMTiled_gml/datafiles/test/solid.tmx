@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="12" height="8" tilewidth="24" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <layer id="1" name="Walls" width="12" height="8">
+  <data encoding="csv">
+2,2,2,2,2,2,2,2,2,2,2,2,
+2,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,0,0,2,
+2,0,0,5,5,5,0,0,0,0,0,2,
+2,0,0,0,0,0,0,0,0,3,2,2,
+2,0,4,0,0,0,0,0,3,2,2,2,
+2,6,0,0,0,0,0,3,2,2,2,2,
+2,2,2,2,2,2,2,2,2,2,2,2
+</data>
+ </layer>
+</map>

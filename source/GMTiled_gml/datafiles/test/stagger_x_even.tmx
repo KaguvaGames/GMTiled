@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="staggered" width="6" height="9" tilewidth="48" tileheight="24" staggeraxis="x" staggerindex="even" infinite="0">
+ <tileset firstgid="1" source="iso.tsx"/>
+ <layer id="1" name="Ground" width="6" height="9">
+  <data encoding="csv">
+2147483657,9,10,2147483649,2147483653,8,
+6,2147483652,2147483651,2147483655,2147483658,2,
+4,5,2147483659,2147483652,10,10,
+11,3,12,2147483659,2147483652,2147483651,
+2147483649,6,0,2147483652,12,2,
+2147483660,2147483660,12,2,2147483660,2147483649,
+0,10,0,2147483652,2147483660,0,
+8,8,0,2147483651,2147483659,2147483658,
+2147483660,1,2147483651,1,0,2147483659
+</data>
+ </layer>
+</map>

@@ -1,0 +1,12 @@
+{
+ "type": "world",
+ "patterns": [
+  {
+   "regexp": "room-(-?\\d+)-(\\d+)\\.tmx",
+   "multiplierX": 312,
+   "multiplierY": 216,
+   "offsetX": 10,
+   "offsetY": 20
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="12" height="8" tilewidth="24" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <tileset firstgid="50" source="pics.tsx"/>
+ <tileset firstgid="100" source="align_unspecified.tsx"/>
+ <tileset firstgid="110" source="align_topleft.tsx"/>
+ <tileset firstgid="120" source="align_top.tsx"/>
+ <tileset firstgid="130" source="align_topright.tsx"/>
+ <tileset firstgid="140" source="align_left.tsx"/>
+ <tileset firstgid="150" source="align_center.tsx"/>
+ <tileset firstgid="160" source="align_right.tsx"/>
+ <tileset firstgid="170" source="align_bottomleft.tsx"/>
+ <tileset firstgid="180" source="align_bottom.tsx"/>
+ <tileset firstgid="190" source="align_bottomright.tsx"/>
+ <layer id="1" name="Ground" width="12" height="8">
+  <data encoding="csv">
+0,0,0,24,0,0,0,0,0,1,0,0,
+14,0,0,17,19,0,14,18,0,0,0,0,
+3,14,0,21,16,14,0,0,0,0,0,17,
+0,0,10,10,0,3,0,12,21,4,0,13,
+0,0,11,13,0,0,19,9,0,0,12,6,
+0,0,4,0,0,0,10,3,4,0,1,0,
+3,0,0,3,3,0,15,0,0,19,0,10,
+4,0,19,10,0,0,0,0,0,17,0,0
+</data>
+ </layer>
+ <objectgroup id="9" name="Things" draworder="index">
+  <object id="1" name="a0" gid="100" x="50" y="60" width="24" height="40" rotation="0"/>
+  <object id="2" name="a1" gid="111" x="98" y="60" width="24" height="40" rotation="90"/>
+  <object id="3" name="a2" gid="122" x="146" y="60" width="24" height="40" rotation="180"/>
+  <object id="4" name="a3" gid="133" x="194" y="60" width="24" height="40" rotation="270"/>
+  <object id="5" name="a4" gid="144" x="242" y="60" width="24" height="40" rotation="0"/>
+  <object id="6" name="a5" gid="155" x="50" y="120" width="24" height="40" rotation="90"/>
+  <object id="7" name="a6" gid="166" x="98" y="120" width="24" height="40" rotation="180"/>
+  <object id="8" name="a7" gid="177" x="146" y="120" width="24" height="40" rotation="270"/>
+  <object id="9" name="a8" gid="180" x="194" y="120" width="24" height="40" rotation="0"/>
+  <object id="10" name="a9" gid="191" x="242" y="120" width="24" height="40" rotation="90"/>
+  <object id="11" gid="8" x="10" y="180" width="24" height="24"/>
+  <object id="12" gid="536870920" x="44" y="180" width="36" height="24"/>
+  <object id="13" gid="1073741832" x="78" y="180" width="48" height="24"/>
+  <object id="14" gid="1610612744" x="112" y="180" width="24" height="24"/>
+  <object id="15" gid="2147483656" x="146" y="180" width="36" height="24"/>
+  <object id="16" gid="2684354568" x="180" y="180" width="48" height="24"/>
+  <object id="17" gid="3221225480" x="214" y="180" width="24" height="24"/>
+  <object id="18" gid="3758096392" x="248" y="180" width="36" height="24"/>
+  <object id="19" gid="111" x="24" y="110" width="30" height="16" rotation="0"/>
+  <object id="20" gid="536871033" x="58" y="110" width="30" height="16" rotation="90"/>
+  <object id="21" gid="1073741955" x="92" y="110" width="30" height="16" rotation="180"/>
+  <object id="22" gid="1610612877" x="126" y="110" width="30" height="16" rotation="270"/>
+  <object id="23" gid="2147483799" x="160" y="110" width="30" height="16" rotation="0"/>
+  <object id="24" gid="2684354721" x="194" y="110" width="30" height="16" rotation="90"/>
+  <object id="25" gid="3221225643" x="228" y="110" width="30" height="16" rotation="180"/>
+  <object id="26" gid="3758096565" x="262" y="110" width="30" height="16" rotation="270"/>
+  <object id="90" gid="1" x="30" y="150" width="48" height="48" opacity="0.5"/>
+  <object id="91" gid="58" x="200" y="140" width="33" height="50"/>
+  <object id="92" gid="7" x="230" y="140" width="24" height="24" visible="0"/>
+ </objectgroup>
+</map>

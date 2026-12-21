@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMTiled",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMTiled",
+  "parent":{"name":"GMTiled","path":"folders/GMTiled.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

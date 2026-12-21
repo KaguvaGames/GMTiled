@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- a comment -->
+<map version="1.10" tiledversion="1.12.2" class="Level" orientation="orthogonal" renderorder="right-down" width="12" height="8" tilewidth="24" tileheight="24" infinite="0" backgroundcolor="#80102030">
+ <properties>
+  <property name="title" value="Caf&#233; &lt;one&gt; &quot;two&quot; &apos;3&apos; &amp;"/>
+  <property name="count" type="int" value="-12"/>
+  <property name="ratio" type="float" value="0.375"/>
+  <property name="on" type="bool" value="true"/>
+  <property name="off" type="bool" value="false"/>
+  <property name="paint" type="color" value="#80ff8000"/>
+  <property name="none" type="color" value=""/>
+  <property name="music" type="file" value="../music/song.ogg"/>
+  <property name="hero" type="object" value="1"/>
+  <property name="nobody" type="object" value="0"/>
+  <property name="stats" type="class" propertytype="Stats"><properties><property name="power" type="int" value="7"/><property name="friend" type="object" value="2"/><property name="inner" type="class" propertytype="More"><properties><property name="deep" value="yes"/></properties></property></properties></property>
+  <property name="lines">first
+second</property>
+  <property name="list" type="list"><item type="int" value="4"/><item value="four"/><item type="object" value="3"/></property>
+ </properties>
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <tileset firstgid="50" source="pics.tsx"/>
+ <objectgroup id="1" name="Shapes" color="#ff0000" offsetx="5" offsety="7">
+  <object id="1" name="Hero" type="Player" x="30.5" y="40"><point/></object>
+  <object id="2" name="Box" x="10" y="20" width="40" height="30" rotation="90"/>
+  <object id="3" name="Egg" class="Old" x="100" y="20" width="40" height="30"><ellipse/></object>
+  <object id="4" name="Pill" x="150" y="20" width="60" height="20"><capsule/></object>
+  <object id="5" name="Poly" x="20" y="100"><polygon points="0,0 40,0 40,40 20,20 0,40"/></object>
+  <object id="6" name="Line" x="80" y="100"><polyline points="0,0 30,10 60,0.5"/></object>
+  <object id="7" name="Words" x="150" y="100" width="90" height="40"><text wrap="1" color="#ff8000" pixelsize="12" fontfamily="Arial" bold="1" halign="center" valign="bottom">Hello &amp; good
+morning</text></object>
+  <object id="8" name="Tree" gid="52" x="200" y="180" width="40" height="66"/>
+  <object id="9" template="slime.tx" x="60" y="180"/>
+  <object id="10" template="slime.tx" name="Boss" x="100" y="180" width="48" height="80"><properties><property name="hp" type="int" value="50"/></properties></object>
+  <object id="11" template="zone.tj" x="200" y="60"/>
+  <object id="12" name="Wall" gid="2" x="240" y="180" width="24" height="24"><properties><property name="strength" type="int" value="9"/></properties></object>
+  <object id="13" name="Solid" x="0" y="190" width="100" height="2"><properties><property name="solid" type="bool" value="true"/></properties></object>
+ </objectgroup>
+</map>

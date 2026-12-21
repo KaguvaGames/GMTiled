@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="isometric" width="6" height="6" tilewidth="48" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="iso.tsx"/>
+ <layer id="1" name="Walls" width="6" height="6">
+  <data encoding="csv">
+3,3,3,3,3,3,
+3,0,0,0,0,3,
+3,0,0,0,0,3,
+3,0,0,3,0,3,
+3,0,0,0,0,3,
+3,3,3,3,3,3
+</data>
+ <properties><property name="solid" type="bool" value="true"/></properties></layer>
+</map>

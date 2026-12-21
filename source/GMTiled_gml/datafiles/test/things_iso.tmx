@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" orientation="isometric" width="6" height="6" tilewidth="48" tileheight="24" infinite="0">
+ <objectgroup id="1" name="Shapes"><object id="1" name="Cell" x="48" y="24" width="24" height="24"/></objectgroup>
+</map>

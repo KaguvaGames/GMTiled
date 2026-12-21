@@ -1,0 +1,338 @@
+[
+{
+"map": "save_csv",
+"picture": "save_csv",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "save_xml",
+"picture": "save_xml",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "save_base64",
+"picture": "save_base64",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "save_zlib",
+"picture": "save_zlib",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "save_gzip",
+"picture": "save_gzip",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "save_zstd",
+"picture": "save_zstd",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "flips",
+"picture": "flips",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "flips",
+"picture": "flips_110",
+"ms": 110,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "flips",
+"picture": "flips_370",
+"ms": 370,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "order_right-down",
+"picture": "order_right-down",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "order_right-down",
+"picture": "order_right-down_110",
+"ms": 110,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "order_right-down",
+"picture": "order_right-down_370",
+"ms": 370,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "order_right-up",
+"picture": "order_right-up",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "order_left-down",
+"picture": "order_left-down",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "order_left-up",
+"picture": "order_left-up",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "grid_stretch",
+"picture": "grid_stretch",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": true
+},
+{
+"map": "grid_preserv",
+"picture": "grid_preserv",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": true
+},
+{
+"map": "iso",
+"picture": "iso",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "iso",
+"picture": "iso_110",
+"ms": 110,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "iso",
+"picture": "iso_370",
+"ms": 370,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "stagger_x_odd",
+"picture": "stagger_x_odd",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "hex_x_odd",
+"picture": "hex_x_odd",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "stagger_x_even",
+"picture": "stagger_x_even",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "hex_x_even",
+"picture": "hex_x_even",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "stagger_y_odd",
+"picture": "stagger_y_odd",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "hex_y_odd",
+"picture": "hex_y_odd",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "stagger_y_even",
+"picture": "stagger_y_even",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "hex_y_even",
+"picture": "hex_y_even",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "oblique",
+"picture": "oblique",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "oblique_both",
+"picture": "oblique_both",
+"ms": 0,
+"x": -54,
+"y": 0,
+"scaled": false
+},
+{
+"map": "infinite_csv",
+"picture": "infinite_csv",
+"ms": 0,
+"x": -384,
+"y": -384,
+"scaled": false
+},
+{
+"map": "infinite_zstd",
+"picture": "infinite_zstd",
+"ms": 0,
+"x": -384,
+"y": -384,
+"scaled": false
+},
+{
+"map": "layers",
+"picture": "layers",
+"ms": 0,
+"x": -4,
+"y": -3,
+"scaled": false
+},
+{
+"map": "blend_add",
+"picture": "blend_add",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "blend_multiply",
+"picture": "blend_multiply",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "blend_screen",
+"picture": "blend_screen",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "blend_exclusion",
+"picture": "blend_exclusion",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "objects_topdown",
+"picture": "objects_topdown",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": true
+},
+{
+"map": "objects_index",
+"picture": "objects_index",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": true
+},
+{
+"map": "objects_iso",
+"picture": "objects_iso",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": true
+},
+{
+"map": "solid",
+"picture": "solid",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+},
+{
+"map": "solid_iso",
+"picture": "solid_iso",
+"ms": 0,
+"x": 0,
+"y": 0,
+"scaled": false
+}
+]

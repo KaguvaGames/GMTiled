@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="oblique" width="8" height="6" tilewidth="24" tileheight="24" skewx="12" skewy="0" infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <layer id="1" name="Ground" width="8" height="6">
+  <data encoding="csv">
+9,0,2147483653,18,8,2147483650,2147483655,7,
+24,1,16,8,2147483653,2147483662,2147483652,4,
+7,17,2147483651,2,23,11,15,0,
+2147483662,0,5,12,2147483656,3,16,11,
+21,21,14,12,2147483664,0,10,22,
+2147483669,19,0,9,2147483667,16,2147483661,13
+</data>
+ </layer>
+</map>

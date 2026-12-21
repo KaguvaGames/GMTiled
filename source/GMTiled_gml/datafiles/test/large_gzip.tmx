@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="150" height="120" tilewidth="24" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <layer id="1" name="Ground" width="150" height="120">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAC/+3dyWrDQBAE0Mq+7+v/f2kaokMwcaJBamySF+ibeMg16NRUJknOa+5qXmtOaq5rnmoOay5q7mve8vl3U/Ncc1RzWfNQ815zVnNb81JzPD37WHMww8/kn87wM/lXM/xsvP9Pfjbe/yc/W/L5zs+WfL7z80v+X/38kv9XPzPP93R6ds75Xk3Pbst/bpbXA1k+DGTJ/5u+LPkdviz5Hb4s+R2+LPkdviz5Hb4s+R2+LPkdviz5Hb4s+R1+Bp+d+y4ZeJcM/NYM/NbYUe1sR+W75Xf4suR3+LLkd/iy5Hf4suR3+LLkd/iy5Hf4suR3+LLkd/iy5Hf4GXx27rtk4F0y8Fsz8FvtqHa3o/Ld8jt8WfI7fFny9Qf5+oPOSn9Qlnz9Qb7+IF9/UJZ8/UH+PvvJ3/lfXpu+HdXudlS+W36HL0t+hy9Lvv4gX3/QWekPypKvP8jXH+TrD8qSrz/I32c/cd+MHdX6OyrfLb/DlyW/w5clX3+Qrz/orPQHZcnXH+TrD/L1B2XJ1x/k77OfuG/Gjmr9HZXvlu/+Qb77B52V/qAs+fqDfP1Bvv6gLPn6g3z9Qb7+oCz5y/3EfTN2VOvvqHy3fPcP8t0/6Kz0B2XJ1x/k6w/y9Qdlydcf5OsP8vUHZclf7ifum7GjWn9H5bvlu3+Q7/5BZ6U/KEu+/iBff5CvPyhLvv4gX3+Qrz8oS/5yP3HfjB3V+jsq3y3f/YN89w86K/1BWfL1B/n6g3z9QVny9Qf5+oN8/UFZ8pf7iftm7KjW31H5bvnuH+S7f9BZ6Q/Kkq8/yNcf5OsPypKvP8jXH+TrD8qSv9xP3DdjR7X+jsp3y3f/IN/9g85Kf1CWfP1Bvv4gX39Qlnz9Qb7+IP+/+R/GyO1EQBkBAA==
+  </data>
+ </layer>
+</map>

@@ -1,0 +1,11 @@
+GMTiled contains no code, pictures or files of other people.
+
+- The readers for .tmx, .tmj, .tsx, .tsj, .tx, .tj and .world files were written from Tiled's description of its file formats.
+- The unpackers for zlib, gzip and Zstandard were written from the public descriptions of these formats (RFC 1950, 1951, 1952 and 8878).
+- The pictures and maps of the demo and of the self-test come out of the Python programs in tools/. They have the licence of this
+  repository.
+- The pictures in source/GMTiled_gml/datafiles/test/ref were drawn by tmxrasterizer, a program that comes with Tiled, from our own maps.
+
+Tiled is a program of its own: https://www.mapeditor.org. Its editor has the GNU General Public License, version 2 or later; the
+library libtiled and tmxrasterizer have the BSD 2-clause licence. None of them is part of this repository. Maps you make with Tiled are
+yours. GMTiled isn't made or endorsed by the makers of Tiled or by YoYo Games.

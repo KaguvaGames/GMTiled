@@ -1,0 +1,32 @@
+{
+ "type": "world",
+ "onlyShowAdjacentMaps": false,
+ "maps": [
+  {
+   "fileName": "save_csv.tmx",
+   "x": 0,
+   "y": 0,
+   "width": 312,
+   "height": 216
+  },
+  {
+   "fileName": "flips.tmx",
+   "x": 312,
+   "y": 0,
+   "width": 192,
+   "height": 120
+  },
+  {
+   "fileName": "iso.tmx",
+   "x": 2000,
+   "y": -400
+  }
+ ],
+ "properties": [
+  {
+   "name": "planet",
+   "type": "string",
+   "value": "Moon"
+  }
+ ]
+}

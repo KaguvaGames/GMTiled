@@ -1,0 +1,9 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_tiled",
+  "name":"shd_tiled",
+  "parent":{"name":"GMTiled","path":"folders/GMTiled.yy",},
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}

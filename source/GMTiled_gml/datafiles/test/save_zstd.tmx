@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="13" height="9" tilewidth="24" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <layer id="1" name="Ground" width="13" height="9">
+  <data encoding="base64" compression="zstd">
+   KLUv/WDUACUGABYdLx+wJWkODMMAjAVMkhxG0aO7WbLblmTbvUkje0tJZGspJQAlACoAN+HIbaiTbxvU6OZe7vTixY20DSd4NfFPfi7w44cTPNtkC9y0T8aPv/LkX7iJHz/aAV6gVtpnjZ5d/LSNNYB18vfxa+Lo1cc9cBOX9vJCG7ELbtSHKzdxFzfUi5pYB6gN7IOtqBM1Wpt1wKvT0U34mxu5B+rsdJs7nfDBnT74n6Onp3a6jZ91gZ2eTbTPD/9z41aO/NEBAQAA+AI=
+  </data>
+ </layer>
+</map>

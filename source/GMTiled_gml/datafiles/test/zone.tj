@@ -1,0 +1,21 @@
+{
+ "type": "template",
+ "object": {
+  "name": "Zone",
+  "type": "Zone",
+  "width": 40,
+  "height": 20,
+  "id": 1,
+  "rotation": 0,
+  "visible": true,
+  "x": 0,
+  "y": 0,
+  "properties": [
+   {
+    "name": "wind",
+    "type": "float",
+    "value": 1.5
+   }
+  ]
+ }
+}

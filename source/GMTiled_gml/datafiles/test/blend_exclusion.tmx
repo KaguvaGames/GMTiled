@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="6" height="5" tilewidth="24" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <layer id="1" name="Under" width="6" height="5">
+  <data encoding="csv">
+17,5,17,17,17,1,
+9,1,13,13,5,17,
+21,1,13,5,13,1,
+21,1,5,1,13,9,
+21,17,9,13,17,1
+</data>
+ </layer>
+ <layer id="2" name="Over" width="6" height="5" mode="exclusion" opacity="0.75">
+  <data encoding="csv">
+12,0,4,0,0,8,
+0,7,9,0,6,2,
+11,16,18,0,0,0,
+17,6,18,24,0,22,
+20,24,12,6,4,2
+</data>
+ </layer>
+</map>

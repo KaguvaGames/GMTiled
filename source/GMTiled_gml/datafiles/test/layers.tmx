@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" width="12" height="8" tilewidth="24" tileheight="24" backgroundcolor="#203040" infinite="0">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <imagelayer id="1" name="Hills" offsetx="7" offsety="13" repeatx="1"><image source="hills.png" width="50" height="34"/></imagelayer>
+ <imagelayer id="2" name="Once" offsetx="150" offsety="90" opacity="0.6" tintcolor="#ffd080"><image source="hills.png" width="50" height="34"/></imagelayer>
+ <layer id="21" name="Back" width="12" height="8" opacity="0.5" offsetx="-4" offsety="2">
+  <data encoding="csv">
+7,0,6,19,12,0,16,15,0,0,0,0,
+9,0,15,11,0,16,9,0,17,4,0,0,
+23,0,9,18,22,23,6,21,13,0,0,0,
+23,17,10,0,14,19,13,9,0,8,2,5,
+9,20,8,0,3,0,4,0,0,15,15,0,
+4,0,11,8,7,19,0,0,9,0,9,13,
+19,0,2,11,0,0,0,0,23,0,4,0,
+3,0,0,7,0,10,24,0,0,0,24,21
+</data>
+ </layer>
+ <layer id="22" name="Tint" width="12" height="8" tintcolor="#ff8040">
+  <data encoding="csv">
+11,0,0,0,0,23,11,12,0,0,0,0,
+5,9,0,0,0,23,17,24,0,14,0,0,
+18,0,3,7,11,0,7,0,13,0,7,0,
+21,19,6,23,16,4,3,8,0,8,0,7,
+0,0,0,8,21,0,0,0,4,0,6,0,
+13,0,0,3,22,0,18,0,15,0,7,20,
+12,0,0,4,0,0,5,11,0,0,0,20,
+15,19,24,2,5,2,10,0,0,12,0,0
+</data>
+ </layer>
+ <group id="3" name="Group" offsetx="6" offsety="-3" opacity="0.8" tintcolor="#a0ffc0">
+ <layer id="23" name="In group" width="12" height="8">
+  <data encoding="csv">
+0,21,11,1,11,12,0,8,18,0,11,12,
+15,0,0,8,17,7,1,0,0,20,6,8,
+0,0,7,21,20,10,0,0,0,0,0,0,
+0,23,15,9,0,6,4,0,1,8,12,0,
+0,0,6,6,0,0,13,19,0,0,0,12,
+6,0,12,0,8,0,0,8,13,0,9,0,
+12,0,0,0,0,16,0,0,8,0,0,0,
+0,0,18,0,0,19,0,17,0,0,7,0
+</data>
+ </layer>
+  <group id="4" name="Inner" offsetx="3" offsety="5" opacity="0.7" tintcolor="#80ffffff">
+ <layer id="24" name="Deep" width="12" height="8" tintcolor="#c0c0ff">
+  <data encoding="csv">
+0,15,0,0,0,0,12,0,16,0,0,17,
+22,8,5,0,11,12,1,3,0,0,0,0,
+0,19,13,1,8,0,24,7,0,0,0,9,
+11,0,0,1,8,0,20,0,13,0,9,0,
+0,19,2,0,0,15,0,8,9,0,0,1,
+0,6,0,10,0,0,22,18,0,9,0,9,
+0,9,2,0,0,15,0,21,0,0,14,7,
+0,0,12,0,0,0,21,4,13,16,19,0
+</data>
+ </layer>
+  </group>
+ </group>
+ <group id="5" name="Gone" visible="0">
+ <layer id="25" name="Hidden" width="12" height="8">
+  <data encoding="csv">
+11,23,6,0,10,23,0,21,0,0,0,19,
+0,0,24,0,6,1,0,0,8,0,0,0,
+0,0,0,0,0,9,0,0,0,0,23,0,
+11,5,18,23,0,8,16,0,0,15,8,16,
+0,0,4,0,0,0,24,0,8,0,15,7,
+9,0,0,23,0,10,11,0,0,0,0,8,
+0,0,23,16,4,14,0,17,0,23,12,24,
+4,0,5,18,0,2,22,0,0,0,0,2
+</data>
+ </layer>
+ </group>
+ <layer id="26" name="Off" width="12" height="8" visible="0">
+  <data encoding="csv">
+0,5,11,20,0,0,14,0,15,0,24,0,
+20,13,5,16,17,1,23,20,0,11,2,19,
+0,20,11,9,0,13,0,1,19,21,24,10,
+11,0,0,0,22,0,11,24,18,16,7,0,
+0,0,1,0,16,0,0,0,13,19,0,0,
+24,4,0,0,22,0,0,0,23,19,0,1,
+0,0,17,0,20,0,24,0,3,0,0,0,
+6,17,5,18,0,18,12,7,23,5,0,1
+</data>
+ </layer>
+</map>

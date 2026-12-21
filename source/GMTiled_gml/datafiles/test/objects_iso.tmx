@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="isometric" width="7" height="7" tilewidth="48" tileheight="24"  infinite="0">
+ <tileset firstgid="1" source="iso.tsx"/>
+ <tileset firstgid="100" source="align_unspecified.tsx"/>
+ <tileset firstgid="110" source="align_topleft.tsx"/>
+ <tileset firstgid="120" source="align_top.tsx"/>
+ <tileset firstgid="130" source="align_topright.tsx"/>
+ <tileset firstgid="140" source="align_left.tsx"/>
+ <tileset firstgid="150" source="align_center.tsx"/>
+ <tileset firstgid="160" source="align_right.tsx"/>
+ <tileset firstgid="170" source="align_bottomleft.tsx"/>
+ <tileset firstgid="180" source="align_bottom.tsx"/>
+ <tileset firstgid="190" source="align_bottomright.tsx"/>
+ <layer id="1" name="Ground" width="7" height="7">
+  <data encoding="csv">
+6,9,6,9,10,8,10,
+0,3,0,3,10,3,2,
+11,0,7,4,9,10,4,
+9,8,4,3,5,5,3,
+3,2,0,6,5,1,8,
+11,2,4,8,9,5,6,
+2,10,7,8,3,0,11
+</data>
+ </layer>
+ <objectgroup id="9" name="Things">
+  <object id="1" gid="100" x="24" y="24" width="24" height="40"/>
+  <object id="2" gid="110" x="60" y="24" width="24" height="40"/>
+  <object id="3" gid="120" x="96" y="24" width="24" height="40"/>
+  <object id="4" gid="130" x="132" y="24" width="24" height="40"/>
+  <object id="5" gid="140" x="24" y="72" width="24" height="40"/>
+  <object id="6" gid="150" x="60" y="72" width="24" height="40"/>
+  <object id="7" gid="160" x="96" y="72" width="24" height="40"/>
+  <object id="8" gid="170" x="132" y="72" width="24" height="40"/>
+  <object id="9" gid="180" x="24" y="120" width="24" height="40"/>
+  <object id="10" gid="190" x="60" y="120" width="24" height="40"/>
+ </objectgroup>
+</map>

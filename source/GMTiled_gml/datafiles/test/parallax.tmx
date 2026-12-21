@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" orientation="orthogonal" width="12" height="8" tilewidth="24" tileheight="24" infinite="0" parallaxoriginx="40" parallaxoriginy="30">
+ <tileset firstgid="1" source="boxes.tsx"/>
+ <group id="1" name="Far" parallaxx="0.5" offsetx="6">
+ <layer id="1" name="Ground" width="12" height="8" parallaxx="0.5" parallaxy="1.5">
+  <data encoding="csv">
+0,20,7,0,11,8,6,7,23,14,1,3,
+0,21,11,8,14,10,7,0,11,6,15,9,
+16,8,13,12,23,15,0,16,23,20,21,5,
+13,22,6,10,0,1,15,17,18,16,13,0,
+3,21,11,6,0,2,0,2,24,18,5,2,
+13,0,6,2,0,0,0,21,0,6,22,14,
+9,1,5,21,20,18,1,17,18,23,21,23,
+12,7,14,19,13,7,23,18,11,18,3,2
+</data>
+ </layer>
+ </group>
+</map>

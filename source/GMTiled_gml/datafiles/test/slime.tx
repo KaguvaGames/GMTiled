@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<template>
+ <tileset firstgid="1" source="tall.tsx"/>
+ <object name="Slime" type="Enemy" gid="3" width="24" height="40">
+  <properties>
+   <property name="hp" type="int" value="3"/>
+   <property name="loot" value="gel"/>
+  </properties>
+ </object>
+</template>
