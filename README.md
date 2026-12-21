@@ -66,6 +66,11 @@ Checked on 20 December 2026.
 - **GMTiled by lazyeye** (itch.io): an older tool with the same name, not related to this one. It turns one map in JSON into a room for GameMaker versions before 2.3, tile layers only.
 - **GMTiled2** (GameMaker Marketplace): reads maps at runtime and creates GameMaker layers from them. We couldn't read its page in full, so we don't compare features.
 
+## Support
+
+GMTiled is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free for any purpose, also in games you sell, with one line in the credits: "Uses GMTiled by Kaguva Games". See [LICENSE](LICENSE).
