@@ -26,6 +26,7 @@ Environment variable `GMTILED_AUTOTEST=1`, the argument `-autotest`, `?autotest=
 
 ## What was learned
 
+- **Phones need `precision highp float;` in the shader.** Without it a real iPhone 13 works out texture places with 16-bit numbers, and dots on tile edges came from the neighbouring tile (25-52 dots in each hexagon picture). Simulators and computers didn't show it.
 - **Browsers drop some struct fields without a word.** `struct[$ "id"] = v` does nothing when the name belongs to a read-only built-in variable (`id`, `object_index`, `bbox_left`, `sprite_width`, `image_number`, ...). `__tiled_keep` stores these under `"_" + name`, `__tiled_get` looks there. `json_parse` has the same trouble with names such as `x` or `layer`: never read parsed data with a dot.
 - **`buffer_decompress` can hang for ever in browsers** on damaged data, so browsers use the unpacker in GML.
 - JSON's `null` is a pointer on computers and `undefined` in browsers.

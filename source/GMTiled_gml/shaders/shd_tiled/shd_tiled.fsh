@@ -1,4 +1,5 @@
 // GMTiled: tiles and pictures of a map.
+precision highp float;   // phones: 16-bit numbers put texture places on the wrong pixel at tile edges (iPhone 13)
 varying vec2 v_place;
 varying vec4 v_colour;
 

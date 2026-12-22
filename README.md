@@ -50,12 +50,14 @@ The self-test compares 42 pictures with what Tiled's own renderer (`tmxrasterize
 | HTML5 (Edge, drawing in software) | 858 | 0 | fewer checks: a browser can't list the game's files |
 | iOS (simulator) | 861 | 0 |  |
 | Android (emulator) | 861 | 0 |  |
+| iPhone 13 (real phone) | 861 | 0 | demo started and kept running |
+| Pixel 9 (real phone, Android 17) | 861 | 0 | demo started and kept running |
 
 Colours differ from Tiled's by at most 2 of 255. Two kinds of pictures may differ in a few dots at edges, because each program rounds in its own way: tiles that are stretched, and in the browser tiles turned by 60 degrees.
 
-The demo was played on Windows by a small program that presses keys. On the other platforms only the self-test ran.
+The demo was played on Windows by a small program that presses keys. On both real phones it was started and checked to keep running; nobody touched it.
 
-**Never tried:** real phones, gamepads and touch, a person playing the demo, YYC builds, Firefox and Safari, large maps made by other people, Tiled versions before 1.10.
+**Never tried:** other phones and tablets, gamepads, touch by a person, a person playing the demo, YYC builds, Firefox and Safari, large maps made by other people, Tiled versions before 1.10.
 
 ## How it compares
 
