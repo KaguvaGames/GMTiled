@@ -23,6 +23,7 @@ Environment variable `GMTILED_AUTOTEST=1`, the argument `-autotest`, `?autotest=
 - `tools/windows/run_windows.ps1 -Work <folder>` builds a copy with Igor and runs it. `run_task.ps1` does the same as a scheduled task, for a computer reached over SSH.
 - `tools/web/run_web.ps1 -Work <folder>` builds for HTML5 and runs it in a hidden Edge.
 - `tools/mac/run_mac.sh`, `tools/mac/run_ios_sim.sh`, `tools/linux/run_linux.sh`, `tools/windows/apk.ps1`.
+- The speed test: `scripts/scr_bench`, started with `-bench` (`run_windows.ps1 -Bench`). It measures against GameMaker's own tilemap on the tileset `ts_bench` (made from the test tiles by `tools/gen_project.py`) and writes `gmtiled_bench.txt`.
 
 ## What was learned
 

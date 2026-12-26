@@ -1,6 +1,6 @@
 # Builds the demo with Igor on Windows (a copy of the project) and runs the self-test or takes the demo's pictures.
-#   powershell -ExecutionPolicy Bypass -File tools\windows\run_windows.ps1 -Work <folder> [-Shots] [-Project <folder of the .yyp>] [-NoBuild]
-param([string]$Work = "$env:TEMP\gmtiled", [string]$Project = '', [int]$Seconds = 300, [switch]$Shots, [switch]$NoBuild, [int]$Jobs = 4)
+#   powershell -ExecutionPolicy Bypass -File tools\windows\run_windows.ps1 -Work <folder> [-Shots | -Bench] [-Project <folder of the .yyp>] [-NoBuild]
+param([string]$Work = "$env:TEMP\gmtiled", [string]$Project = '', [int]$Seconds = 300, [switch]$Shots, [switch]$Bench, [switch]$NoBuild, [int]$Jobs = 4)
 $ErrorActionPreference = 'Continue'
 $repo = (Resolve-Path "$PSScriptRoot\..\..").Path
 if (-not $Project) { $Project = "$repo\source\GMTiled_gml" }
@@ -28,10 +28,11 @@ if (-not $NoBuild) {
 }
 $save = Join-Path $env:LOCALAPPDATA 'GMTiled'
 Get-ChildItem $save -Filter 'gmtiled_*' -ErrorAction SilentlyContinue | Remove-Item -Force -Recurse
-$arg = if ($Shots) { '-shots' } else { '-autotest' }
+$arg = if ($Shots) { '-shots' } elseif ($Bench) { '-bench' } else { '-autotest' }
 $p = Start-Process -FilePath $runner -ArgumentList "-game `"$bin\data.win`" -debugoutput `"$out\runner.log`" $arg" -WorkingDirectory $bin -PassThru
 if (-not $p.WaitForExit($Seconds * 1000)) { $p.Kill(); 'TIMEOUT' }
 "exit code: $($p.ExitCode)"
 Get-ChildItem $save -Filter 'gmtiled_*' -ErrorAction SilentlyContinue | Copy-Item -Destination $out -Recurse -Force
 Select-String -Path "$out\runner.log" -Pattern 'ERROR|exception|unhandled|shots done' -Context 0, 8 | Select-Object -First 4 | ForEach-Object { $_.ToString() }
-if (Test-Path "$out\gmtiled_log.txt") { Get-Content "$out\gmtiled_log.txt" } elseif (-not $Shots) { Get-Content "$out\runner.log" -Tail 30 }
+if ($Bench) { if (Test-Path "$out\gmtiled_bench.txt") { Get-Content "$out\gmtiled_bench.txt" } else { Get-Content "$out\runner.log" -Tail 30 } }
+elseif (Test-Path "$out\gmtiled_log.txt") { Get-Content "$out\gmtiled_log.txt" } elseif (-not $Shots) { Get-Content "$out\runner.log" -Tail 30 }

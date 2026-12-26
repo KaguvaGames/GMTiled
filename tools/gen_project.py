@@ -13,7 +13,9 @@ ROOMS = {"rm_start": ["obj_app"]}
 KIT_SCRIPTS = ["GMTiled", "GMTiled_read", "GMTiled_unpack", "GMTiled_draw", "GMTiled_solid", "GMTiled_place", "GMTiled_world"]
 OURS = ["obj_tiled_layer"]  # objects that belong to GMTiled, not to the demo
 # sprite: its pictures in tools/art, origin
-SPRITES = {"spr_hero": (["spr_hero", "spr_hero_step"], 8, 17), "spr_coin": (["spr_coin"], 8, 8), "spr_test": (["spr_test"], 5, 9)}
+SPRITES = {"spr_hero": (["spr_hero", "spr_hero_step"], 8, 17), "spr_coin": (["spr_coin"], 8, 8), "spr_test": (["spr_test"], 5, 9), "spr_bench_tiles": (["spr_bench_tiles"], 0, 0)}
+# tileset for the speed test: its sprite, tile size, offset x y, gap x y, columns, tiles
+TILESETS = {"ts_bench": ("spr_bench_tiles", 24, 24, 2, 2, 3, 3, 6, 24)}
 SPRITE_OF = {"obj_coin": "spr_coin", "obj_test_thing": "spr_test"}
 
 
@@ -198,6 +200,49 @@ def gen_sprites():
     return list(SPRITES)
 
 
+def gen_tilesets():
+    for s, (spr, tw, th, ox, oy, sx, sy, cols, count) in TILESETS.items():
+        write(os.path.join(G, "tilesets", s, s + ".yy"), '''{
+  "$GMTileSet":"v1",
+  "%%Name":"%s",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":0,
+    "SerialiseWidth":0,
+    "TileSerialiseData":[],
+  },
+  "name":"%s",
+  "out_columns":%d,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Demo",
+    "path":"folders/Demo.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"%s",
+    "path":"sprites/%s/%s.yy",
+  },
+  "spriteNoExport":true,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":%d,
+  "tilehsep":%d,
+  "tilevsep":%d,
+  "tileWidth":%d,
+  "tilexoff":%d,
+  "tileyoff":%d,
+  "tile_count":%d,
+}''' % (s, s, cols, spr, spr, spr, th, sx, sy, tw, ox, oy, count))
+    return list(TILESETS)
+
+
 SPRITE = '''{
   "$GMSprite":"v2",
   "%Name":"@NAME@",
@@ -284,9 +329,11 @@ def main():
     scripts = gen_scripts()
     shaders = gen_shaders()
     sprites = gen_sprites()
+    tilesets = gen_tilesets()
     res = [(s, "scripts/%s/%s.yy" % (s, s)) for s in scripts]
     res += [(s, "shaders/%s/%s.yy" % (s, s)) for s in shaders]
     res += [(s, "sprites/%s/%s.yy" % (s, s)) for s in sprites]
+    res += [(s, "tilesets/%s/%s.yy" % (s, s)) for s in tilesets]
     res += [(o, "objects/%s/%s.yy" % (o, o)) for o in objs]
     res += [(r, "rooms/%s/%s.yy" % (r, r)) for r in rooms]
     inc = []

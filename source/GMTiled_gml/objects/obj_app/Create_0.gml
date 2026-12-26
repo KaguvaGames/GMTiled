@@ -8,5 +8,7 @@ if (os_browser == browser_not_a_browser) exception_unhandled_handler(function(e)
     return 1;
 });
 testing = demo_switch("autotest");
+benching = !testing && demo_switch("bench");
 if (testing) test_begin();
+else if (benching) bench_begin();
 else demo_begin(demo_switch("shots"));

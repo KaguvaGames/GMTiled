@@ -59,6 +59,26 @@ The demo was played on Windows by a small program that presses keys. On both rea
 
 **Never tried:** other phones and tablets, gamepads, touch by a person, a person playing the demo, YYC builds, Firefox and Safari, large maps made by other people, Tiled versions before 1.10.
 
+## When to use it
+
+**A good choice for:** maps designed in Tiled, opened while the game runs with nothing to set up in GameMaker; isometric, hexagonal, staggered and infinite maps, which GameMaker's rooms don't have; animated tiles, objects with their properties, worlds of many maps, slopes and ledges.
+
+**Better with GameMaker's own tilemap:** levels made in the room editor (it draws faster: 2.0 against 3.2 ms a frame on the Windows PC), and games that read thousands of single tiles every frame (`tilemap_get` is about seven times faster).
+
+## Speed
+
+Measured on the Windows PC (VM build, vsync off), against GameMaker's own tilemap holding the same tiles. Each case is the middle of 9 runs after 2 to warm up; frames are the middle of three 2-second windows, taken in turns with the built-in tilemap. Lower is better.
+
+| Case | GMTiled | Built-in tilemap |
+|---|---|---|
+| Load + first draw, small map (64x44, 4 layers) | 142.7 ms | - |
+| Load + first draw, large map (150x120, zstd) | 83.8 ms | - |
+| Read 10,000 tiles | 23.9 ms | 3.32 ms |
+| Change 1,000 tiles + draw once | 3.51 ms | 2.25 ms |
+| One frame, camera moving over the large map | 3.18 ms | 1.98 ms |
+
+The small map takes longer to load than the large one: it reads three files and five pictures, the large map one file and one picture. GameMaker's rooms load with the game, so loading has no built-in number. Reading single tiles costs about 2.4 microseconds each, seven times GameMaker's `tilemap_get`: for whole-map work, read once into your own array. Repeat it with `-bench` (`tools/windows/run_windows.ps1 -Bench`); the table is written to `gmtiled_bench.txt` in the save folder.
+
 ## How it compares
 
 Checked on 20 December 2026.
