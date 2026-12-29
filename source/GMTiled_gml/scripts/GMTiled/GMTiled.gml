@@ -1,5 +1,5 @@
 // GMTiled: maps made with the Tiled map editor, loaded while the game runs. See docs/GUIDE.md.
-// Uses GMTiled by Kaguva Games. Tiled is a program of its own: https://www.mapeditor.org
+// Uses GMTiled by Kaguva. Tiled is a program of its own: https://www.mapeditor.org
 
 #macro TILED_VERSION "1.0.0"
 #macro __TILED_BLOCK 32

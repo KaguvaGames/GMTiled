@@ -90,11 +90,11 @@ Checked on 20 December 2026.
 
 ## Support
 
-GMTiled is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMTiled is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
-Free for any purpose, also in games you sell, with one line in the credits: "Uses GMTiled by Kaguva Games". See [LICENSE](LICENSE).
+Free for any purpose, also in games you sell, with one line in the credits: "Uses GMTiled by Kaguva". See [LICENSE](LICENSE).
 
 GMTiled isn't made or endorsed by Thorbjørn Lindeijer or the other makers of Tiled, or by YoYo Games. Tiled is a program of its own. No part of it is in here: see [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt).
