@@ -2,7 +2,7 @@
 
 Maps made with the free editor [Tiled](https://www.mapeditor.org), loaded while your GameMaker game runs. Draw them in Tiled, save, and the game shows them: no rooms to convert, no tilesets to set up twice. Every function starts with `tiled_`.
 
-![The demo: a village made in Tiled](docs/picture.png)
+![The demo: a flat village map from Tiled, shown as a model with trees, houses and light](docs/picture.png)
 
 - **Reads Tiled's files as they are:** `.tmx` and `.tmj` maps, `.tsx` and `.tsj` tilesets, templates, `.world` files. Tile data as XML, CSV or Base64, with gzip, zlib or Zstandard.
 - **Every kind of map:** orthogonal, isometric, staggered, hexagonal and oblique, of a fixed size or infinite, with all flips and turns, tiles of any size, animated tiles, and tilesets made of single pictures.
@@ -36,7 +36,7 @@ tiled_free(map);
 
 ## The demo
 
-Open `source/GMTiled_gml/GMTiled.yyp` and run it: a village, an isometric garden and a hexagonal island. Walk with the arrow keys, W A S D, a gamepad or a finger, and collect the coins. The buttons at the top change the map and show the solid shapes.
+Open `source/GMTiled_gml/GMTiled.yyp` and run it. The first page shows the village map as a model: a shader of the demo gives the map's own tiles depth, so the flat map stands up into trees, houses and a river, with four seasons, a night with lamps, and shadows (the button *Next season* or the T key). The other pages show the maps as Tiled does: the village, an isometric garden and a hexagonal island. Walk with the arrow keys, W A S D, a gamepad or a finger, and collect the coins. The buttons at the top change the map and show the solid shapes.
 
 ## Tested
 

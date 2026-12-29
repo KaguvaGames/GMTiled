@@ -1,4 +1,4 @@
-// The demo: three maps made with Tiled to walk around in. Nothing in here is needed to use GMTiled.
+// The demo: three maps made with Tiled to walk around in, and the first of them as a model (scr_model). Nothing in here is needed to use GMTiled.
 
 /// How the game was started: GMTILED_AUTOTEST=1, the argument -autotest, ?autotest=1 in a browser, or the file demo_switches.txt on phones.
 function demo_switch(name) {
@@ -18,8 +18,8 @@ function demo_switch(name) {
 }
 
 function demo_begin(shots) {
-    global.demo = { map: undefined, solid: undefined, names: ["village", "garden", "island"], now: 0, hero: { x: 0, y: 0, face: 1, walk: 0 }, view: camera_create(), zoom: 3, x: 0, y: 0, coins: 0, words: "", shapes: false, info: false,
-        placed: false, steps: 0, load_ms: 0, shots: shots, wait: 0, pointer: false };
+    global.demo = { map: undefined, solid: undefined, names: ["model", "village", "garden", "island"], now: 0, hero: { x: 0, y: 0, face: 1, walk: 0 }, view: camera_create(), zoom: 3, x: 0, y: 0, coins: 0, words: "", shapes: false, info: false,
+        placed: false, picture: -1, steps: 0, load_ms: 0, shots: shots, wait: 0, pointer: false };
     view_enabled = true;
     view_visible[0] = true;
     view_xport[0] = 0;
@@ -33,7 +33,14 @@ function demo_begin(shots) {
 function demo_open(which) {
     var d = global.demo, t = get_timer(), start;
     tiled_free(d.map);   // its instances and layers go too
+    d.map = undefined;
+    model_end();
     d.now = which;
+    d.words = "";
+    if (which == 0) {
+        if (model_begin().map == undefined) d.words = tiled_error();
+        return;
+    }
     d.map = tiled_load("maps/" + d.names[which] + ".tmx");
     d.load_ms = (get_timer() - t) / 1000;
     if (d.map == undefined) {
@@ -74,7 +81,7 @@ function demo_camera(amount) {
 
 function demo_step() {
     var d = global.demo, dt = min(0.05, delta_time / 1000000), dx = 0, dy = 0, n, r, i, sign_at, p;
-    if (d.map == undefined) return;
+    if (d.map == undefined && d.now > 0) return;
     dx = (keyboard_check(vk_right) || keyboard_check(ord("D"))) - (keyboard_check(vk_left) || keyboard_check(ord("A")));
     dy = (keyboard_check(vk_down) || keyboard_check(ord("S"))) - (keyboard_check(vk_up) || keyboard_check(ord("W")));
     for (i = 0; i < 4; i++) if (gamepad_is_connected(i)) {
@@ -86,12 +93,17 @@ function demo_step() {
     if (!mouse_check_button(mb_left)) d.pointer = false;
     if (d.pointer) {
         // the finger or mouse button held down: walk there
-        dx = d.x + device_mouse_x_to_gui(0) / d.zoom - d.hero.x;
-        dy = d.y + device_mouse_y_to_gui(0) / d.zoom - d.hero.y;
+        dx = d.now == 0 ? (device_mouse_x_to_gui(0) - 640) / 12 : d.x + device_mouse_x_to_gui(0) / d.zoom - d.hero.x;
+        dy = d.now == 0 ? (device_mouse_y_to_gui(0) - 390) / 8 : d.y + device_mouse_y_to_gui(0) / d.zoom - d.hero.y;
         if (point_distance(0, 0, dx, dy) < 3) {
             dx = 0;
             dy = 0;
         }
+    }
+    if (d.now == 0) {
+        global.model.zoom = clamp(global.model.zoom + (mouse_wheel_down() - mouse_wheel_up()) * 40, 150, 700);
+        model_step(dt, dx, dy);
+        return;
     }
     if (mouse_wheel_up()) d.zoom = min(6, d.zoom + 1);
     if (mouse_wheel_down()) d.zoom = max(1, d.zoom - 1);
@@ -122,6 +134,10 @@ function demo_draw_hero() {
 
 function demo_draw() {
     var d = global.demo, things = [d.hero], m = d.map, i;
+    if (d.now == 0) {
+        d.picture = model_draw(1280, 720);
+        return;
+    }
     if (m == undefined) return;
     gpu_set_texfilter(false);
     if (d.placed) {
@@ -168,16 +184,26 @@ function demo_button(x, y, w, text, on) {
 }
 
 function demo_gui() {
-    var d = global.demo, names = ["Village", "Garden", "Island"], i, open = -1;
+    var d = global.demo, names = ["Model", "Village", "Garden", "Island"], i, open = -1;
     display_set_gui_size(1280, 720);
+    if (d.now == 0 && d.picture != -1) if (surface_exists(d.picture)) {
+        gpu_set_blendenable(false);
+        draw_surface_stretched(d.picture, 0, 0, 1280, 720);
+        gpu_set_blendenable(true);
+    }
     if (d.shots) {
         demo_shots();
         return;
     }
-    for (i = 0; i < 3; i++) if (demo_button(16 + i * 156, 14, 144, names[i], d.now == i) || keyboard_check_pressed(ord(string(i + 1)))) open = i;
-    if (demo_button(500, 14, 144, "Shapes", d.shapes)) d.shapes = !d.shapes;
-    if (demo_button(656, 14, 120, "Info", d.info)) d.info = !d.info;
-    demo_text(1256, 20, "Coins " + string(d.coins), 2.4, make_colour_rgb(255, 220, 100), fa_right);
+    for (i = 0; i < 4; i++) if (demo_button(16 + i * 136, 14, 126, names[i], d.now == i) || keyboard_check_pressed(ord(string(i + 1)))) open = i;
+    if (d.now == 0) {
+        if (demo_button(576, 14, 246, "Next season", false) || keyboard_check_pressed(ord("T"))) global.model.wanted = floor(max(global.model.wanted, global.model.mood) + 1.001);
+    }
+    else {
+        if (demo_button(576, 14, 126, "Shapes", d.shapes)) d.shapes = !d.shapes;
+        if (demo_button(712, 14, 110, "Info", d.info)) d.info = !d.info;
+    }
+    demo_text(1256, 20, "Coins " + string(d.now == 0 ? global.model.taken : d.coins), 2.4, make_colour_rgb(255, 220, 100), fa_right);
     if (d.words != "") {
         draw_set_alpha(0.75);
         draw_set_colour(c_black);
@@ -196,10 +222,10 @@ function demo_gui() {
 function demo_shots() {
     var d = global.demo;
     d.wait++;
-    if (d.wait < 40) return;
+    if (d.wait < (d.now == 0 ? 420 : 40)) return;
     d.wait = 0;
-    surface_save(application_surface, "gmtiled_shot_" + d.names[d.now] + ".png");
+    surface_save(d.now == 0 ? d.picture : application_surface, "gmtiled_shot_" + d.names[d.now] + ".png");
     show_debug_message("[gmtiled] shot " + d.names[d.now] + ", " + string(d.steps) + " drawing steps, " + string(fps_real) + " frames a second possible");
-    if (d.now < 2) demo_open(d.now + 1);
+    if (d.now < 3) demo_open(d.now + 1);
     else game_end();
 }

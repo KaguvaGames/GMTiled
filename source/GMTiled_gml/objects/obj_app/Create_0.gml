@@ -12,3 +12,8 @@ benching = !testing && demo_switch("bench");
 if (testing) test_begin();
 else if (benching) bench_begin();
 else demo_begin(demo_switch("shots"));
+film = !testing && !benching && os_browser == browser_not_a_browser ? environment_get_variable("GMTILED_FILM") : "";
+if (film != "") {
+    model_end();
+    model_film_begin(film);
+}

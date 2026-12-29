@@ -1,0 +1,9 @@
+{
+  "$GMShader":"",
+  "%Name":"shd_model_form",
+  "name":"shd_model_form",
+  "parent":{"name":"GMTiled","path":"folders/GMTiled.yy",},
+  "resourceType":"GMShader",
+  "resourceVersion":"2.0",
+  "type":1,
+}
